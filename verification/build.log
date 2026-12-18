@@ -1,0 +1,271 @@
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+ScalarPlusNuclear.Basic exit 0 in 22s, 0 warnings
+ScalarPlusNuclear.Proofs.BallNetVolume exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Consequences exit 0 in 22s, 0 warnings
+ScalarPlusNuclear.Construction exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Main exit 0 in 20s, 0 warnings
+ScalarPlusNuclear.Proofs.AdaptiveBlocks exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Families exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.BlockSampling exit 0 in 28s, 0 warnings
+ScalarPlusNuclear exit 0 in 20s, 0 warnings
+ScalarPlusNuclear.Proofs.Blocks exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Current exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.BranchEstimates exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CompactGeneralizedEigenspaces exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.ChainOperators exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.ConstructionCompletion exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.ConstructQuotient exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.ContinuousTestMeasureCover exit 0 in 17s, 0 warnings
+ScalarPlusNuclear.Proofs.ConstructionTransport exit 0 in 24s, 2 warnings
+ScalarPlusNuclear\Proofs\ConstructionTransport.lean:37:56: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ScalarPlusNuclear\Proofs\ConstructionTransport.lean:37:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ScalarPlusNuclear.Proofs.ChartTransport exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CotypeAveraging exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CutAverages exit 0 in 7s, 0 warnings
+ScalarPlusNuclear.Proofs.CyclicSpectrum exit 0 in 10s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteConvexDomination exit 0 in 10s, 0 warnings
+ScalarPlusNuclear.Proofs.EigenblockBounds exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.FinitePietsch exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.FrameCorrection exit 0 in 15s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianComparisonWeights exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianContraction exit 0 in 16s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianIntegrationByParts exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianMiddleKashin exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianComparisonStein exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianRademacher exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.BernoulliRademacher exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianCotypeFour exit 0 in 17s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianCotypeTransfer exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianDyadic exit 0 in 15s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianCotypeTwo exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianGridNorm exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianRowProjection exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianInterpolation exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianRowDotLaw exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianDirectSumComparison exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianSmallBall exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianRows exit 0 in 31s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianNormTail exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianFrameNormalization exit 0 in 33s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianSupportPositivePart exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianRowEvents exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteSupportProbability exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.GraphDistances exit 0 in 34s, 0 warnings
+ScalarPlusNuclear.Proofs.HaarOrbitLaw exit 0 in 19s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertDomination exit 0 in 22s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertFlagTransport exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertProjectionApproximation exit 0 in 22s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertSum exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertTrace exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertTriangularization exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteRankHilbertTrace exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteSpectralSchur exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertColumnBounds exit 0 in 20s, 0 warnings
+ScalarPlusNuclear.Proofs.IsotropicGaussianRows exit 0 in 31s, 0 warnings
+ScalarPlusNuclear.Proofs.KashinRestriction exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianSignRadius exit 0 in 30s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianKashinNet exit 0 in 32s, 0 warnings
+ScalarPlusNuclear.Proofs.IsotropicBlockRows exit 0 in 30s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianKashinProbability exit 0 in 34s, 0 warnings
+ScalarPlusNuclear.Proofs.LocalQuotientStep exit 0 in 33s, 0 warnings
+ScalarPlusNuclear.Proofs.Lifting exit 0 in 39s, 0 warnings
+ScalarPlusNuclear.Proofs.MeasurableGramSchmidt exit 0 in 32s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixEuclideanOperators exit 0 in 32s, 1 warnings
+ScalarPlusNuclear\Proofs\MatrixEuclideanOperators.lean:18:85: warning: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [EuclideanSpace.real_norm_sq_eq, Fintype.sum_prod_type, euclideanColumn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ScalarPlusNuclear.Proofs.GaussianColumnInvariance exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.Nuclear exit 0 in 41s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianMatrixNormMean exit 0 in 31s, 0 warnings
+ScalarPlusNuclear.Proofs.CompactOperators exit 0 in 22s, 0 warnings
+ScalarPlusNuclear.Proofs.CompactIdeal exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.Complexification exit 0 in 36s, 0 warnings
+ScalarPlusNuclear.Proofs.CompactPowers exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.ComplexificationSpectrum exit 0 in 30s, 0 warnings
+ScalarPlusNuclear.Proofs.DiagonalBlocks exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.CompactPowerSpectral exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteRankCommutators exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertSchmidtCompact exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteRankBlocks exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.InvariantTrace exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixMasks exit 0 in 33s, 0 warnings
+ScalarPlusNuclear.Proofs.NuclearBound exit 0 in 36s, 0 warnings
+ScalarPlusNuclear.Proofs.NuclearHilbertFactorization exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.Commutators exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertPowers exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.NuclearLimit exit 0 in 71s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertSpectralDiagonals exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.OrthogonalHaar exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.OrthogonalSynthesis exit 0 in 20s, 0 warnings
+ScalarPlusNuclear.Proofs.OrthogonalFrameMarginal exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.OrthonormalACBlock exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianHaarMarginal exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianRowColumnLaw exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.HaarKashinSampling exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.PairwiseNonisomorphism exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianFrameRowSampling exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.PowerQuotientIndependence exit 0 in 22s, 0 warnings
+ScalarPlusNuclear.Proofs.PointDerivation exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.QuotientChartStep exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.ProjectionEstimates exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.ApproximationProperty exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.QuotientOperator exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.RieszWalsh exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.QuotientLifting exit 0 in 31s, 0 warnings
+ScalarPlusNuclear.Proofs.ScalarReduction exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.CotypeBlocks exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.PairGeometry exit 0 in 30s, 0 warnings
+ScalarPlusNuclear.Proofs.DiagonalApproximation exit 0 in 31s, 0 warnings
+ScalarPlusNuclear.Proofs.SchauderBasis exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.PietschGram exit 0 in 32s, 0 warnings
+ScalarPlusNuclear.Proofs.Schedule exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.ExtendedGram exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.MainReduction exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.LiftingSchedule exit 0 in 35s, 0 warnings
+ScalarPlusNuclear.Proofs.Pietsch exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.PietschTables exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.PietschCellCoefficients exit 0 in 34s, 0 warnings
+ScalarPlusNuclear.Proofs.Schur exit 0 in 37s, 0 warnings
+ScalarPlusNuclear.Proofs.SchurHilbert exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SequentialIsometries exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteChartHistory exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.NuclearHilbertLimit exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteChartPath exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.ShiftAverages exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.GlobalChartHistory exit 0 in 19s, 0 warnings
+ScalarPlusNuclear.Proofs.SignedPermutationAverage exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseGramComparison exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.HaarWishartComparison exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseGramCover exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseMatrixPairing exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseMatrixTruncation exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseGaussianWidth exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixDeletion exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseProjectionDeletion exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixTrimmedResidual exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SpectralSummability exit 0 in 20s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixCorrection exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixMixedNorms exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.StageDensity exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixNormalizedCorrection exit 0 in 27s, 6 warnings
+ScalarPlusNuclear\Proofs\MatrixNormalizedCorrection.lean:71:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ScalarPlusNuclear\Proofs\MatrixNormalizedCorrection.lean:71:8: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ScalarPlusNuclear\Proofs\MatrixNormalizedCorrection.lean:118:8: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ScalarPlusNuclear\Proofs\MatrixNormalizedCorrection.lean:118:12: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ScalarPlusNuclear\Proofs\MatrixNormalizedCorrection.lean:71:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ScalarPlusNuclear\Proofs\MatrixNormalizedCorrection.lean:118:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ScalarPlusNuclear.Proofs.BranchReduction exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseProjectionMasks exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.StageLists exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseProjectionTrace exit 0 in 26s, 0 warnings
+ScalarPlusNuclear.Proofs.HilbertChartStep exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.ProjectionMatrixContraction exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseProjectionGramApproximation exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.Summing exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SparseProjectionHaarMatrix exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.SummingIdentity exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.SummingReduction exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteDimensionalProjection exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.ScalarEstimate exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.SectionNineIdeals exit 0 in 18s, 0 warnings
+ScalarPlusNuclear.Proofs.SeparatedProjection exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentIdeals exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.TablePartition exit 0 in 28s, 0 warnings
+ScalarPlusNuclear.Proofs.TensorExtension exit 0 in 29s, 0 warnings
+ScalarPlusNuclear.Proofs.TraceBlockStep exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.TensorExtensionEquiv exit 0 in 25s, 0 warnings
+ScalarPlusNuclear.Proofs.CompactSquare exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentCommutatorSpan exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.DisjointProjectionStep exit 0 in 20s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentRepresentations exit 0 in 27s, 0 warnings
+ScalarPlusNuclear.Proofs.DisjointProjections exit 0 in 11s, 0 warnings
+ScalarPlusNuclear.Proofs.ProjectiveRowExtension exit 0 in 15s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentDecompositions exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixRowExtension exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.SharpPowers exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixColumnRows exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.TraceReduction exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.MatrixSparseExtension exit 0 in 15s, 0 warnings
+ScalarPlusNuclear.Proofs.BlockMatrixExtension exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CotypeConstruction exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.BlockSparseSampling exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.CotypeBounds exit 0 in 24s, 0 warnings
+ScalarPlusNuclear.Proofs.Cotype exit 0 in 21s, 0 warnings
+ScalarPlusNuclear.Proofs.ExtendBlockOperators exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.HaarACBlock exit 0 in 20s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierLifting exit 0 in 23s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierRadiusSource exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.TraceExtension exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.TraceEstimate exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.TreeSchedule exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.ConstructionAssembly exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.Proposition73Reduction exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.ChartTimes exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierIteration exit 0 in 16s, 0 warnings
+ScalarPlusNuclear.Proofs.ChartSlot exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierRows exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.ChartBirths exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.FiniteCoefficientApproximation exit 0 in 19s, 0 warnings
+ScalarPlusNuclear.Proofs.ChartRecursion exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierRowsExactification exit 0 in 15s, 0 warnings
+ScalarPlusNuclear.Proofs.ExactFiniteCoefficients exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.BranchCharts exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierWalshStep exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierGaussianTesting exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.PowerCardinality exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierWalshTableGlue exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.PisierFinite exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.IdealCardinalityBlocks exit 0 in 15s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentIdealCardinality exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.PowerQuotientLower exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.PowerQuotients exit 0 in 12s, 0 warnings
+ScalarPlusNuclear.Proofs.WishartBlockAlignment exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.NumberedReduction exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentSharpPowers exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentCommutators exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentHUnitality exit 0 in 15s, 0 warnings
+ScalarPlusNuclear.Proofs.WishartMatrixAlgebra exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianWishartMoments exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianSparseComparator exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.GaussianHaarWishart exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.WishartComparison exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.WishartSymmetrization exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.WishartExpectationBound exit 0 in 14s, 0 warnings
+ScalarPlusNuclear.Proofs.HaarSparseProjectionProbability exit 0 in 18s, 0 warnings
+ScalarPlusNuclear.Proofs.MainTheorems exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.CurrentManuscript exit 0 in 13s, 0 warnings
+ScalarPlusNuclear.Proofs.All exit 0 in 13s, 0 warnings
+
+Verify.lean
+'ScalarPlusNuclear.Proofs.theorem11Real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarPlusNuclear.Proofs.theorem11Complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarPlusNuclear.Proofs.theorem12Real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarPlusNuclear.Proofs.theorem12Complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarPlusNuclear.Proofs.lemma21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarPlusNuclear.Proofs.numberedStatements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarPlusNuclear.Proofs.currentManuscriptStatements' depends on axioms: [propext, Classical.choice, Quot.sound]
+Project modules in the environment: 224
+Checked 3937 declarations, including 2970 theorems
+Axioms declared inside the project: []
+Declarations using other axioms: 0
+Verify.lean exit 0

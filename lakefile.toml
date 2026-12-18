@@ -1,0 +1,11 @@
+name = "scalar-plus-nuclear"
+version = "0.1.0"
+defaultTargets = ["ScalarPlusNuclear"]
+
+[[lean_lib]]
+name = "ScalarPlusNuclear"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
